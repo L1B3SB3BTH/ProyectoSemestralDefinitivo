@@ -59,3 +59,22 @@ button {
   outline: 3px solid rgba(13, 91, 215, 0.3);
   outline-offset: 3px;
 }
+
+
+footer {
+  margin-top: auto;
+}
+
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.app-content {
+  flex: 1;
+}
+
+footer {
+  margin-top: auto;
+}
